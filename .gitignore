@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pth
+ckpt_*/
+attack_results/
+runs*/
+pairs_out_*/
+edit_pack_*/
+*.log
+_occ_cache/
+.DS_Store
+.idea/
+.claude/
+figures_out/
+v1.0-*.tgz
